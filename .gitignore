@@ -1,0 +1,21 @@
+# Build folders
+bin/
+obj/
+
+# Databases
+*.db
+*.db-wal
+*.db-shm
+*.db-journal
+
+# Visual Studio & VS Code settings
+.vs/
+.vscode/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# OS generated files
+desktop.ini
+Thumbs.db
